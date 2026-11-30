@@ -1,0 +1,41 @@
+# Diztoa
+
+**Website:** https://diztoa.com/
+
+## English
+
+Diztoa is a free online image distortion tool. Choose an effect, open an image, adjust it, and export a PNG or JPEG at the original size. All processing happens in your browser — your images are never uploaded.
+
+**Features**
+
+- Seven effects: Spherize, Fisheye, Bulge, Pinch, Twirl, Wave and Liquify.
+- Hover or focus an effect card to preview the result before opening an image.
+- Liquify brush for local reshaping, with undo and redo.
+- Export PNG or JPEG at the original dimensions.
+- No account, no upload, no cookies and no analytics. Available in English and Simplified Chinese.
+
+**About this repository**
+
+This repository contains a short project introduction in English and Simplified Chinese. It is not a source-code release.
+
+**Contact:** support@diztoa.com
+
+## 中文
+
+**官网：** https://diztoa.com/
+
+Diztoa 是一个免费的在线图片变形工具。选好效果、导入图片、调整参数，即可按原始尺寸导出 PNG 或 JPEG。所有处理都在浏览器中完成，图片不会上传。
+
+**主要功能**
+
+- 七种效果：球面化、鱼眼、膨胀、收缩、漩涡、波浪、液化。
+- 导入图片前，悬停或聚焦效果卡片即可预览变化。
+- 液化画笔支持局部推移像素，并可撤销、重做。
+- 按原始尺寸导出 PNG 或 JPEG。
+- 无需账号、不上传图片、无 Cookie、无数据分析；支持英文与简体中文。
+
+**关于本仓库**
+
+本仓库只包含中英文项目介绍，不发布源代码。
+
+**联系邮箱：** support@diztoa.com
