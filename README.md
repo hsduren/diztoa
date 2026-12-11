@@ -16,7 +16,11 @@ Diztoa is a free online image distortion tool. Choose an effect, open an image, 
 
 **About this repository**
 
-This repository contains a short project introduction in English and Simplified Chinese. It is not a source-code release.
+This repository contains a bilingual project introduction and tutorials. It is not a source-code release.
+
+**Pixau tutorial**
+
+- [How to crop a photo on a Mac: Preview or Pixau?](docs/articles/mac-crop-photo.en.md)
 
 **Contact:** support@diztoa.com
 
@@ -36,6 +40,10 @@ Diztoa 是一个免费的在线图片变形工具。选好效果、导入图片�
 
 **关于本仓库**
 
-本仓库只包含中英文项目介绍，不发布源代码。
+本仓库收录中英文项目介绍和教程，不发布源代码。
+
+**Pixau 教程**
+
+- [Mac 上怎么裁剪照片？用「预览」还是 Pixau？](docs/articles/mac-crop-photo.md)
 
 **联系邮箱：** support@diztoa.com
