@@ -20,6 +20,7 @@ This repository contains a bilingual project introduction and tutorials. It is n
 
 **Pixau tutorial**
 
+- [How to edit cover text on a Mac without redesigning the image](docs/articles/edit-cover-text.en.md)
 - [How to crop a photo on a Mac: Preview or Pixau?](docs/articles/mac-crop-photo.en.md)
 
 **Contact:** support@diztoa.com
@@ -44,6 +45,7 @@ Diztoa 是一个免费的在线图片变形工具。选好效果、导入图片�
 
 **Pixau 教程**
 
+- [Mac 封面怎么改字？用 Pixau 改文字图层，不用重做](docs/articles/edit-cover-text.md)
 - [Mac 上怎么裁剪照片？用「预览」还是 Pixau？](docs/articles/mac-crop-photo.md)
 
 **联系邮箱：** support@diztoa.com
