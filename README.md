@@ -18,6 +18,10 @@ Diztoa is a free online image distortion tool. Choose an effect, open an image, 
 
 This repository contains a bilingual project introduction and tutorials. It is not a source-code release.
 
+**Diztoa tutorials**
+
+- [How to invert a picture online and keep the background transparent](docs/articles/invert-transparent-png.en.md)
+
 **Pixau tutorial**
 
 - [How to edit cover text on a Mac without redesigning the image](docs/articles/edit-cover-text.en.md)
@@ -42,6 +46,10 @@ Diztoa 是一个免费的在线图片变形工具。选好效果、导入图片�
 **关于本仓库**
 
 本仓库收录中英文项目介绍和教程，不发布源代码。
+
+**Diztoa 教程**
+
+- [图片怎么反色？透明 PNG 反色后怎么保留透明背景？](docs/articles/invert-transparent-png.md)
 
 **Pixau 教程**
 
