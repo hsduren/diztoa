@@ -21,6 +21,7 @@ This repository contains a bilingual project introduction and tutorials. It is n
 **Diztoa tutorials**
 
 - [How to invert a picture online and keep the background transparent](docs/articles/invert-transparent-png.en.md)
+- [How to blur a name and avatar without hiding the first chat message](docs/articles/blur-selected.en.md)
 
 **Pixau tutorial**
 
@@ -50,6 +51,7 @@ Diztoa 是一个免费的在线图片变形工具。选好效果、导入图片�
 **Diztoa 教程**
 
 - [图片怎么反色？透明 PNG 反色后怎么保留透明背景？](docs/articles/invert-transparent-png.md)
+- [图片怎么只模糊选中的部分？用两个选区保留第一行聊天内容](docs/articles/blur-selected.md)
 
 **Pixau 教程**
 
